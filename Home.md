@@ -4,7 +4,7 @@
 
 La estructura del código del proyecto final se basará en la contenida en la práctica del tema 12, Hypermedia control en RESTful Web Services, donde hasta este punto se habrá elaborado al menos el recurso user y se tendrá conocimiento de patrones de diseño MVC y CSR, además de los principios REST y el modelo de madurez de Richardson, este último resalta la importancia de Hypermedia control en los recursos de los Web Services RESTful. Tal como se mencionó en los requerimientos, los RESTful Web Services residirán en el mapping /api/v1/ y tendrán los siguientes recursos y métodos HTTP disponibles.
 
-##Proyecto:
+## Proyecto:
 
 Administración del código Para cada recurso se creará un branch en GitHub a partir de develop. 
 A través del desarrollo cada uno de los recursos hará merge con el branch develop cuando esté listo y aquellos dependientes como directory y file podrán ser un solo branch, pero se recomienda que sea independientes. Para más información acerca de operación de git, se recomienda ir al sitio oficial https://git-scm.com/ Finalmente, cuando se haga el merge de develop con el branch master para la versión final, esta también será identificada con un tag en la versión estable, por ejemplo, v1.0.
@@ -42,7 +42,7 @@ maven-war-plugin 2.3
 
 maven-compiler- plugin 3.1
 
-##Guías:
+## Guías:
 
 showOptions: a. Los métodos HTTP permitidos serán agregados al response header llamado Allow b. La documentación de éste y otros recursos será manejada por el modelo OptionsDoc parte del paquete utm.model, que ha sido anotado por @XmlRootElement y tiene como único atributo un HashMap<HttpMethod, String>, donde será almacenada la relación método-descripción.
 
