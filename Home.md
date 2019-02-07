@@ -1,4 +1,4 @@
-Welcome to the RESTfulWS wiki!
+
 
 Acerca de:
 La estructura del código del proyecto final se basará en la contenida en la práctica del tema 12, Hypermedia control en RESTful Web Services, donde hasta este punto se habrá elaborado al menos el recurso user y se tendrá conocimiento de patrones de diseño MVC y CSR, además de los principios REST y el modelo de madurez de Richardson, este último resalta la importancia de Hypermedia control en los recursos de los Web Services RESTful. Tal como se mencionó en los requerimientos, los RESTful Web Services residirán en el mapping /api/v1/ y tendrán los siguientes recursos y métodos HTTP disponibles.
